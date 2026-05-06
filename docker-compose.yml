@@ -1,0 +1,7 @@
+services:
+  sphinx:
+    build: .
+    volumes:
+      - "./default.conf:/etc/nginx/conf.d/default.conf:ro"
+    ports:
+      - "81:80/tcp"
